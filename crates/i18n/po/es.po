@@ -16031,6 +16031,7 @@ msgstr "Mensaje guardado en {name}"
 
 #. interface
 #: crates/ui-egui/src/files.rs
+#, fuzzy
 msgid "Saved the message to {name}, written from what this computer keeps of it: not byte for byte as it was received"
 msgstr "Mensaje guardado en {name}, escrito a partir de lo que este equipo conserva de él: no byte a byte tal como se recibió"
 
@@ -26037,6 +26038,7 @@ msgstr "no existe ese párrafo"
 
 #. what a command says
 #: crates/model/src/rich.rs
+#, fuzzy
 msgid "no such signature"
 msgstr "no existe esa firma"
 
@@ -26216,6 +26218,7 @@ msgstr "solo están aquí los encabezados de «{subject}», así que no se puede
 
 #. what a command says
 #: crates/engine/src/sync_driver/as_received.rs
+#, fuzzy
 msgid "only the headers of “{subject}” are here, so it can't be saved as a message"
 msgstr "solo están aquí los encabezados de «{subject}», así que no se puede guardar como mensaje"
 
@@ -27779,6 +27782,7 @@ msgstr "el texto de «{subject}» no se puede leer en este equipo, así que no s
 
 #. what a command says
 #: crates/engine/src/sync_driver/as_received.rs
+#, fuzzy
 msgid "the text of “{subject}” can't be read on this computer, so it can't be saved as a message"
 msgstr "el texto de «{subject}» no se puede leer en este equipo, así que no se puede guardar como mensaje"
 
@@ -30546,6 +30550,7 @@ msgstr "«{subject}» aún no se ha descargado: ábralo cuando esté en línea y
 
 #. what a command says
 #: crates/engine/src/sync_driver/as_received.rs
+#, fuzzy
 msgid "“{subject}” isn't downloaded yet: open it once you're online, then save it"
 msgstr "«{subject}» aún no se ha descargado: ábralo cuando esté en línea y luego guárdelo"
 
@@ -30557,6 +30562,7 @@ msgstr "«{subject}» era demasiado grande para descargarlo: solo está aquí su
 
 #. what a command says
 #: crates/engine/src/cmd/file.rs crates/engine/src/sync_driver/as_received.rs
+#, fuzzy
 msgid "“{subject}” was too large to download: only its header is here, so it can't be saved as a message"
 msgstr "«{subject}» era demasiado grande para descargarlo: solo está aquí su encabezado, así que no se puede guardar como mensaje"
 
